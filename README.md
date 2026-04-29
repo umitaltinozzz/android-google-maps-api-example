@@ -1,36 +1,46 @@
 # Android Google Maps API Example
 
-![Status](https://img.shields.io/badge/status-portfolio%20archive-blue)
-![Project](https://img.shields.io/badge/type-coursework%20project-informational)
-![Stack](https://img.shields.io/badge/stack-Android%20%7C%20Kotlin%20%7C%20Google Maps API%20%7C%20Gradle-333333)
-![License](https://img.shields.io/badge/license-MIT-green)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)
+![Gradle](https://img.shields.io/badge/Gradle-02303A?style=for-the-badge&logo=gradle&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
-Android sample project demonstrating Google Maps integration and map-based mobile UI usage.
+A native Android example project demonstrating Google Maps integration. The app structure includes map configuration, location-oriented screens, and basic activity navigation around map-based content.
 
-## Project Status
+## What It Does
 
-Completed mobile API integration lab project.
-
-## Features
-
-- Google Maps activity setup
-- Map rendering configuration
-- Android permissions and manifest integration
-- Coursework-level API integration example
+- Integrates Google Maps into a native Android project
+- Defines map-related activity and manifest configuration
+- Separates screens for location and place-oriented flows
+- Demonstrates the setup required for map API usage on Android
 
 ## Tech Stack
 
-Android, Kotlin, Google Maps API, Gradle
+- Android
+- Kotlin / Java project structure
+- Google Maps API
+- Gradle
 
-## Local Setup
+## API Key Setup
 
-Open with Android Studio, add your own Google Maps API key in the manifest or a secure local configuration, then sync Gradle.
+The original API key was removed before publishing. To run the map screen:
+
+1. Create a Google Maps API key from Google Cloud Console.
+2. Replace `YOUR_GOOGLE_MAPS_API_KEY` in `app/src/main/AndroidManifest.xml`.
+3. Restrict the key to your package name and SHA certificate fingerprint.
+
+## Running Locally
+
+1. Open the project in Android Studio.
+2. Add your Google Maps API key.
+3. Sync Gradle.
+4. Run the app on an emulator or Android device.
 
 ## Repository Notes
 
-- The original Google Maps API key was removed and replaced with a placeholder.
-- `local.properties` and build artifacts are excluded.
+No private API key, `local.properties`, APK, or generated build output is committed.
 
 ## License
 
-Released under the MIT License.
+MIT License.
